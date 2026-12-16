@@ -37,8 +37,8 @@ export function ProfilePhoto({ hasPhoto }: ProfilePhotoProps) {
         className="absolute -inset-[1.5px] rounded-2xl bg-gradient-to-br from-[#10B981] via-[#3B82F6]/80 to-[#10B981]/75 opacity-90 shadow-[0_0_28px_-4px_rgba(16,185,129,0.45),0_0_24px_-6px_rgba(59,130,246,0.4)]"
       />
 
-      <div className="relative overflow-hidden rounded-2xl bg-[#111827] p-2.5 shadow-2xl">
-        <div className="relative aspect-square w-full overflow-hidden rounded-xl border border-[#10B981]/30 bg-[#0B0F19] ring-1 ring-[#3B82F6]/20">
+      <div className="relative overflow-hidden rounded-2xl bg-[#111827] p-1 shadow-2xl">
+        <div className="relative aspect-[25/24] w-full overflow-hidden rounded-[14px] border border-[#10B981]/30 bg-[#0B0F19] ring-1 ring-[#3B82F6]/20">
           {/* Render profile photo only when present on disk, with client error fallback */}
           {hasPhoto && (
             /* eslint-disable-next-line @next/next/no-img-element */
