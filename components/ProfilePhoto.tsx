@@ -25,15 +25,21 @@ export function ProfilePhoto({ hasPhoto }: ProfilePhotoProps) {
   }, [hasPhoto]);
 
   return (
-    <div className="relative mx-auto w-full max-w-[300px] lg:mx-0">
-      {/* Subtle ambient accent border glow */}
+    <div className="group relative mx-auto w-full max-w-[300px] lg:mx-0">
+      {/* Ambient outer emerald & blue halo */}
       <div
         aria-hidden="true"
-        className="absolute -inset-0.5 rounded-2xl bg-gradient-to-br from-[#10B981]/50 via-[#1F2937] to-[#3B82F6]/50 opacity-80 blur-[1px]"
+        className="absolute -inset-2 rounded-3xl bg-gradient-to-br from-[#10B981]/40 via-[#3B82F6]/30 to-[#10B981]/35 opacity-80 blur-xl transition-opacity duration-500 group-hover:opacity-100"
       />
 
-      <div className="relative overflow-hidden rounded-2xl border border-[#1F2937] bg-[#111827] p-2.5 shadow-2xl">
-        <div className="relative aspect-[4/4.3] w-full overflow-hidden rounded-xl border border-[#1F2937]/80 bg-[#0B0F19]">
+      {/* Crisp luminous gradient border */}
+      <div
+        aria-hidden="true"
+        className="absolute -inset-[1.5px] rounded-2xl bg-gradient-to-br from-[#10B981] via-[#3B82F6]/80 to-[#10B981]/75 opacity-90 shadow-[0_0_28px_-4px_rgba(16,185,129,0.45),0_0_24px_-6px_rgba(59,130,246,0.4)]"
+      />
+
+      <div className="relative overflow-hidden rounded-2xl bg-[#111827] p-2.5 shadow-2xl">
+        <div className="relative aspect-[4/4.3] w-full overflow-hidden rounded-xl border border-[#10B981]/30 bg-[#0B0F19] ring-1 ring-[#3B82F6]/20">
           {/* Render profile photo only when present on disk, with client error fallback */}
           {hasPhoto && (
             /* eslint-disable-next-line @next/next/no-img-element */
