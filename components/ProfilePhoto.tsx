@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { MapPin } from "lucide-react";
 import { PROFILE } from "@/data/portfolio";
 
 interface ProfilePhotoProps {
@@ -39,7 +38,7 @@ export function ProfilePhoto({ hasPhoto }: ProfilePhotoProps) {
       />
 
       <div className="relative overflow-hidden rounded-2xl bg-[#111827] p-2.5 shadow-2xl">
-        <div className="relative aspect-[4/4.3] w-full overflow-hidden rounded-xl border border-[#10B981]/30 bg-[#0B0F19] ring-1 ring-[#3B82F6]/20">
+        <div className="relative aspect-square w-full overflow-hidden rounded-xl border border-[#10B981]/30 bg-[#0B0F19] ring-1 ring-[#3B82F6]/20">
           {/* Render profile photo only when present on disk, with client error fallback */}
           {hasPhoto && (
             /* eslint-disable-next-line @next/next/no-img-element */
@@ -71,17 +70,6 @@ export function ProfilePhoto({ hasPhoto }: ProfilePhotoProps) {
               </p>
             </div>
           )}
-
-          {/* Subtle bottom executive strip */}
-          <div className="absolute inset-x-0 bottom-0 flex items-center justify-between border-t border-[#1F2937]/80 bg-[#0B0F19]/95 px-3.5 py-2.5 backdrop-blur-md">
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-medium text-[#9CA3AF]">
-              <MapPin className="h-3.5 w-3.5 text-[#10B981]" />
-              {PROFILE.locationShort}
-            </span>
-            <span className="rounded-full border border-[#10B981]/30 bg-[#10B981]/10 px-2 py-0.5 text-[10px] font-semibold text-[#10B981]">
-              M.Com &apos;23
-            </span>
-          </div>
         </div>
       </div>
     </div>
