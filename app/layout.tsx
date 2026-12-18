@@ -15,14 +15,32 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://godsaab.com"),
   title: "Bhagwan Singh | Assistant Manager – Digital & Performance Marketing",
   description:
-    "Performance marketing specialist with 2.5+ years of agency experience managing ₹80L–₹1.3Cr in monthly ad spend across global luxury hospitality, D2C e-commerce, consumer apps, and high-intent lead generation brands.",
+    "Assistant Manager – Digital & Performance Marketing managing ₹80L–₹1.3Cr monthly ad spend across Google, Meta, TikTok & ChatGPT Ads.",
   openGraph: {
-    title: "Bhagwan Singh | Digital & Performance Marketing Portfolio",
+    title: "Bhagwan Singh — Performance Marketing Portfolio",
     description:
-      "Brand portfolio, paid media platforms, attribution stack, and agency leadership experience in Gurugram, India.",
+      "Assistant Manager – Digital & Performance Marketing managing ₹80L–₹1.3Cr monthly ad spend across Google, Meta, TikTok & ChatGPT Ads.",
+    url: "https://godsaab.com",
+    siteName: "Bhagwan Singh",
     type: "website",
+    images: [
+      {
+        url: "/images/bhagwan-singh.jpg",
+        width: 800,
+        height: 768,
+        alt: "Bhagwan Singh — Performance Marketing Portfolio",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Bhagwan Singh — Performance Marketing Portfolio",
+    description:
+      "Assistant Manager – Digital & Performance Marketing managing ₹80L–₹1.3Cr monthly ad spend across Google, Meta, TikTok & ChatGPT Ads.",
+    images: ["/images/bhagwan-singh.jpg"],
   },
 };
 
